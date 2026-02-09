@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "392548855077",
+    "project_id": "staybeyond-240fc",
+    "storage_bucket": "staybeyond-240fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392548855077:android:d7ee53943dedc8c8bb3ecc",
+        "android_client_info": {
+          "package_name": "com.example.stay_beyond"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASiJgek-nkBaUPWv7BAzN8_qTF_1ThQx8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
